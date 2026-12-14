@@ -2,3 +2,6 @@ baseURL = 'https://laparca.github.io/'
 languageCode = 'es-es'
 title = 'El Blog de Laparca'
 theme = 'ananke'
+
+[params]
+favicon = 'static/favicon.ico'
